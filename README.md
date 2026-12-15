@@ -1,0 +1,1 @@
+# Vast CMS Assets
